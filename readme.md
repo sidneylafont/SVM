@@ -1,6 +1,6 @@
 # Support Vector Machine (SVM)
 
-Implementation of Support Vector Machine (SVM) for classification tasks, implemented from scratch.
+Implementation of Support Vector Machine (SVM) for classification tasks, from scratch.
 
 # Overview
 
